@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TickUp</string>
+
+    <!-- Pantalla Principal -->
+    <string name="titulo_app">TickUp</string>
+    <string name="lista_de_tareas">Lista de Tareas</string>
+    <string name="agregar_tarea">+ Agregar Tarea</string>
+    <string name="sin_tareas">No hay tareas aún.\n¡Agrega una nueva!</string>
+
+    <!-- Pantalla Agregar Tarea -->
+    <string name="agregar_nueva_tarea">Agregar Nueva Tarea</string>
+    <string name="ingresa_la_tarea">Ingresa la Tarea Nueva</string>
+    <string name="hint_nombre_tarea">Nombre de la tarea…</string>
+    <string name="cancelar">Cancelar</string>
+    <string name="guardar">Guardar</string>
+
+    <!-- Widgets Lab 8 adaptados -->
+    <string name="selecciona_prioridad">Selecciona la Prioridad:</string>
+    <string name="prioridad_niveles">Niveles: Baja | Media | Alta</string>
+    <string name="fecha_limite">Fecha Límite</string>
+    <string name="hora_limite">Hora Límite</string>
+    <string name="seleccionar_fecha">Seleccionar Fecha</string>
+    <string name="seleccionar_hora">Seleccionar Hora</string>
+    <string name="califica_importancia">Califica la importancia de esta tarea:</string>
+    <string name="enviar_calificacion">Enviar</string>
+
+    <!-- Pantalla Detalles de Tarea -->
+    <string name="detalles_de_tarea">Detalles de Tarea</string>
+    <string name="detalles_de_la_tarea">Detalles de la Tarea</string>
+    <string name="completada">Completada</string>
+    <string name="marcar_como_completada">✔ Marcar como Completada</string>
+    <string name="borrar_tarea">🗑 Borrar Tarea</string>
+    <string name="creada_el">Creada el: %1$s</string>
+    <string name="prioridad_label">Prioridad:</string>
+    <string name="fecha_limite_label">Fecha Límite:</string>
+    <string name="hora_limite_label">Hora Límite:</string>
+    <string name="importancia_label">Importancia:</string>
+
+    <!-- Pantalla Configuración -->
+    <string name="configuracion">Configuración</string>
+    <string name="configuracion_general">Configuración General</string>
+    <string name="mostrar_tareas_completadas">Mostrar tareas completadas</string>
+    <string name="borrar_todas_las_tareas">🗑 Borrar todas las tareas</string>
+    <string name="sobre_mi">Sobre mí</string>
+    <string name="version">Versión 1.0</string>
+</resources>

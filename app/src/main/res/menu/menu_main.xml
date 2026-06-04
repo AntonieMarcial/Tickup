@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Menú de la toolbar principal con ícono de configuración -->
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/action_configuracion"
+        android:title="@string/configuracion"
+        android:icon="@drawable/baseline_settings_24"
+        app:iconTint="#FFFFFF"
+        app:showAsAction="ifRoom" />
+
+</menu>

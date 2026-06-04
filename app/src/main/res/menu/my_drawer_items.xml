@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <group android:checkableBehavior="single">
+
+        <item
+            android:id="@+id/nav_tareas"
+            android:icon="@android:drawable/ic_menu_agenda"
+            android:title="Mis Tareas" />
+
+        <item
+            android:id="@+id/nav_mapa"
+            android:icon="@android:drawable/ic_menu_mylocation"
+            android:title="Mi Ubicación" />
+
+        <item
+            android:id="@+id/nav_configuracion"
+            android:icon="@android:drawable/ic_menu_preferences"
+            android:title="Configuración" />
+
+    </group>
+
+    <item android:title="Soporte">
+        <menu>
+            <item
+                android:id="@+id/nav_acerca"
+                android:icon="@android:drawable/ic_menu_info_details"
+                android:title="Acerca de" />
+        </menu>
+    </item>
+
+</menu>
